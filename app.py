@@ -21,6 +21,7 @@ app.config.suppress_callback_exceptions = True
 
 # Load data from csv
 def load_data():
+    # Nuevo cambio para tomar la función del ejercicio anterior
     return pd.read_csv("./datos_energia.csv",parse_dates=['time'], index_col='time')
 
 
